@@ -1,0 +1,2 @@
+Flask>=2.0
+# (mais o que você já usa, p.ex. ollama SDK)

@@ -1,0 +1,10 @@
+FROM llama2:13b
+
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+PARAMETER num_ctx 4096
+
+SYSTEM """
+Sempre responda em português brasileiro (pt-BR).
+Seja claro, objetivo, apropriada e formal.
+"""

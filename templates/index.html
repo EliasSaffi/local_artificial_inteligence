@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>ALECO Chat</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <!-- SIDEBAR -->
+    <nav class="sidebar">
+      <h1 class="logo">ALECO</h1>
+      <ul class="menu">
+        <li class="menu-item selected">Home</li>
+        <li class="menu-item">Administrador</li>
+        <li class="menu-item">Perfil</li>
+      </ul>
+    </nav>
+    <!-- MAIN CHAT -->
+    <section class="chat-area">
+      <div id="chat-container" class="messages">
+        <!-- As mensagens serão injetadas aqui -->
+      </div>
+      <div class="input-area">
+        <input
+          id="message-input"
+          type="text"
+          placeholder="Digite sua mensagem..."
+        />
+        <button id="send-button">Enviar</button>
+      </div>
+    </section>
+  </div>
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
